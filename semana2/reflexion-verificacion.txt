@@ -1,8 +1,8 @@
 Reflexión de verificación responsable
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Jhon Dairon Mendoza Lloreda 
+Fecha:23/05/2026
+Nombre de la rama:JHON MENDOZA 
 
 Escribe una reflexión de 8 a 10 líneas respondiendo las siguientes preguntas:
 
@@ -11,4 +11,4 @@ Escribe una reflexión de 8 a 10 líneas respondiendo las siguientes preguntas:
 3. ¿Por qué la accesibilidad también es una forma de inclusión digital?
 4. ¿Qué relación tiene el formulario “Participa” con la participación ciudadana?
 
-Respuesta:
+Respuesta:Compartir información sin verificar propaga noticias falsas que generan pánico, desinformación y dañan la reputación de las personas. Por el contrario, la verificación responsable actúa como un escudo para la comunidad, protegiendo la cohesión social, la toma de decisiones informadas y la seguridad colectiva ante posibles fraudes o manipulaciones
